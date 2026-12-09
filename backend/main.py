@@ -4,19 +4,24 @@ from sqlalchemy.orm import Session
 from sqlalchemy.exc import SQLAlchemyError
 
 from backend.database import get_db
+from backend.ml.api import router as ml_router
 
 
 app = FastAPI(
-    title="AquaML",
-    description="Sistema de gestión y optimización acuícola",
-    version="0.1.0"
+    title="PIGMOPROC",
+    description="Sistema inteligente de gestión y optimización acuícola",
+    version="0.2.0"
 )
+
+
+# Integración del módulo de Machine Learning
+app.include_router(ml_router)
 
 
 @app.get("/")
 def inicio():
     return {
-        "aplicacion": "AquaML",
+        "aplicacion": "PIGMOPROC",
         "estado": "activo"
     }
 

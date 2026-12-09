@@ -1,0 +1,8 @@
+# Complemento para Python 3.11. No sustituir requirements.txt.
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+joblib==1.5.3
+python-multipart==0.0.29
+# Necesario para las pruebas de la API
+httpx==0.28.1
