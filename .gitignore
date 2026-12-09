@@ -1,2 +1,53 @@
+# =====================================
+# PIGMOPROC - Git Ignore
+# =====================================
+
+# Credenciales y configuración privada
 .env
-__pycache__
+.env.*
+!.env.example
+!.env.ml.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datos privados de las granjas
+Granjas-datos/
+
+# Artefactos generados por Machine Learning
+artifacts/
+*.joblib
+*.pkl
+
+# Bases de datos locales
+*.sqlite
+*.sqlite3
+*.db
+
+# Archivos comprimidos
+*.zip
+*.tar.gz
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Frontend (para futuras fases)
+node_modules/
+dist/
